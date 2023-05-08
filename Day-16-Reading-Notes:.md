@@ -1,7 +1,7 @@
 Alexander Echols
 07 May 2023
 
-
+# Capital One, Almost Capital None
 As Cybersecurity professionals in training it would seem like a brilliant idea to study attack methods from previous attacks to understand how the enemy thinks.
 1. The 3 commands used in the attack are:
     * Get Credentials - obtained security creds knows as ****-WAF-Role account (an IAM account)
